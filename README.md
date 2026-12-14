@@ -31,5 +31,5 @@ Outside of software, I love playing pickleball, lifting, and growing my Letterbo
 
 ## Reach me
 
-- Email: hitshah@ttu.edu
+- Email: hitarthshah1000@gmail.com
 - LinkedIn: [hitarth1000](https://www.linkedin.com/in/hitarth1000)
